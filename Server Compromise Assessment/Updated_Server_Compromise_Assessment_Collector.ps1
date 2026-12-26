@@ -1,7 +1,7 @@
 <#
 .SYNOPSIS
   Read-only Windows compromise-assessment artifact collector.
-
+  
 .DESCRIPTION
   Rebuilds the collection shown in the supplied transcript. Designed for
   Windows PowerShell 5.1. Run locally as an administrator on each server
